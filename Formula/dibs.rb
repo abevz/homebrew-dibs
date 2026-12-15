@@ -1,28 +1,28 @@
 class Dibs < Formula
   desc "Local execution ledger for AI agents"
   homepage "https://github.com/abevz/dibs"
-  version "0.3.1"
+  version "0.4.2"
   license "Apache-2.0"
 
   on_arm do
     on_macos do
-      url "https://github.com/abevz/dibs/releases/download/v0.3.1/dibs_darwin_arm64.tar.gz"
-      sha256 "8df852933fef442da14a81d94775c72f098a6051702e93582ac956dd8862a293"
+      url "https://github.com/abevz/dibs/releases/download/v0.4.2/dibs_darwin_arm64.tar.gz"
+      sha256 "bbaacc4b8206697d5f132b4fd856b3afdbef9fac2035a1127225305b7fa11b8c"
     end
     on_linux do
-      url "https://github.com/abevz/dibs/releases/download/v0.3.1/dibs_linux_arm64.tar.gz"
-      sha256 "ef92d6d156cbe84541b6de9ad46f68c1c93ba6d2745685fbe8c84871a11d9ad7"
+      url "https://github.com/abevz/dibs/releases/download/v0.4.2/dibs_linux_arm64.tar.gz"
+      sha256 "5bb7f1728178bad5c6c524ae64c25d26843cbbfc17d99dadf1949d7ae753d8d2"
     end
   end
 
   on_intel do
     on_macos do
-      url "https://github.com/abevz/dibs/releases/download/v0.3.1/dibs_darwin_amd64.tar.gz"
-      sha256 "d376f80eb91a0ac05edd531aa972c384a1ebf531bc0dc2269aae380a587b5f2c"
+      url "https://github.com/abevz/dibs/releases/download/v0.4.2/dibs_darwin_amd64.tar.gz"
+      sha256 "43f3168d073c91823f43a93a827969207bacec82617ddb19ac841b0a270d14c1"
     end
     on_linux do
-      url "https://github.com/abevz/dibs/releases/download/v0.3.1/dibs_linux_amd64.tar.gz"
-      sha256 "f8df6a1d4ea997020707f12b05a6e0de46b5e8237a7ab2e3ddd041e359b3a6e1"
+      url "https://github.com/abevz/dibs/releases/download/v0.4.2/dibs_linux_amd64.tar.gz"
+      sha256 "f63d161abdd94c4aae3fe4057a2787cd2f702a54b35b5d83bc1d703fa4119973"
     end
   end
 
